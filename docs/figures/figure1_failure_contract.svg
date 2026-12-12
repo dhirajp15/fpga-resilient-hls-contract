@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .title{font:700 38px Arial,sans-serif;fill:#17324d}.box{fill:#eaf5fb;stroke:#3b82b6;stroke-width:3;rx:12}.decision{fill:#d7ecf7;stroke:#3b82b6;stroke-width:3}.ok{fill:#d7ecf7;stroke:#3b82b6;stroke-width:3;rx:12}.fail{fill:#eaf5fb;stroke:#3b82b6;stroke-width:3;rx:12}.txt{font:600 24px Arial,sans-serif;fill:#17324d;text-anchor:middle}.small{font:500 20px Arial,sans-serif;fill:#294b63;text-anchor:middle}.arrow{stroke:#3b82b6;stroke-width:3;fill:none;marker-end:url(#a)}
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,1 L10,6 L0,11 z" fill="#3b82b6"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="white"/>
+  <text x="800" y="62" class="title" text-anchor="middle">Bounded FPGA Transaction Failure Contract</text>
+  <rect x="70" y="150" width="240" height="120" class="box"/><text x="190" y="198" class="txt">Request</text><text x="190" y="232" class="small">data + metadata</text>
+  <rect x="390" y="150" width="270" height="120" class="box"/><text x="525" y="198" class="txt">Integrity checks</text><text x="525" y="232" class="small">sample + weight CRCs</text>
+  <rect x="740" y="150" width="270" height="120" class="box"/><text x="875" y="198" class="txt">Compatibility</text><text x="875" y="232" class="small">version + quantization</text>
+  <rect x="1090" y="150" width="290" height="120" class="box"/><text x="1235" y="198" class="txt">Attempt 1</text><text x="1235" y="232" class="small">duplicate accumulation</text>
+  <path d="M310 210H390M660 210H740M1010 210H1090" class="arrow"/>
+  <polygon points="1235,340 1370,440 1235,540 1100,440" class="decision"/><text x="1235" y="432" class="txt">States</text><text x="1235" y="465" class="small">agree?</text>
+  <path d="M1235 270V338" class="arrow"/>
+  <rect x="1300" y="650" width="240" height="110" class="ok"/><text x="1420" y="695" class="txt">Commit result</text><text x="1420" y="728" class="small">valid status</text>
+  <path d="M1370 440H1460V648" class="arrow"/><text x="1424" y="420" class="small">yes</text>
+  <rect x="760" y="385" width="260" height="110" class="box"/><text x="890" y="430" class="txt">Retry once</text><text x="890" y="463" class="small">attempt 2</text>
+  <path d="M1100 440H1022" class="arrow"/><text x="1060" y="420" class="small">no</text>
+  <polygon points="890,570 1025,670 890,770 755,670" class="decision"/><text x="890" y="662" class="txt">States</text><text x="890" y="695" class="small">agree?</text>
+  <path d="M890 495V568" class="arrow"/>
+  <rect x="420" y="615" width="250" height="110" class="fail"/><text x="545" y="660" class="txt">Safe termination</text><text x="545" y="693" class="small">zero + reason</text>
+  <path d="M755 670H672" class="arrow"/><text x="714" y="650" class="small">no</text>
+  <path d="M1025 670H1298" class="arrow"/><text x="1150" y="650" class="small">yes</text>
+  <rect x="75" y="385" width="300" height="110" class="fail"/><text x="225" y="430" class="txt">Reject before execute</text><text x="225" y="463" class="small">explicit fault status</text>
+  <path d="M525 270V330H225V383" class="arrow"/><path d="M875 270V330H225" class="arrow"/><text x="335" y="315" class="small">check fails</text>
+</svg>

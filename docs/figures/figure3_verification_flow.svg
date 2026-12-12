@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><style>.title{font:700 38px Arial,sans-serif;fill:#17324d}.box{fill:#eaf5fb;stroke:#3b82b6;stroke-width:3;rx:12}.pass{fill:#d7ecf7;stroke:#3b82b6;stroke-width:3;rx:12}.txt{font:700 25px Arial,sans-serif;fill:#17324d;text-anchor:middle}.small{font:500 20px Arial,sans-serif;fill:#294b63;text-anchor:middle}.arrow{stroke:#3b82b6;stroke-width:3;fill:none;marker-end:url(#a)}</style><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,1 L10,6 L0,11 z" fill="#3b82b6"/></marker></defs>
+  <rect width="1600" height="900" fill="white"/><text x="800" y="70" class="title" text-anchor="middle">Claim-to-Evidence Verification Flow</text>
+  <rect x="80" y="230" width="260" height="150" class="box"/><text x="210" y="285" class="txt">Self-checking</text><text x="210" y="320" class="txt">testbench</text><text x="210" y="355" class="small">six fixed cases</text>
+  <rect x="430" y="150" width="280" height="150" class="box"/><text x="570" y="210" class="txt">Native C++</text><text x="570" y="250" class="small">reference behavior</text>
+  <rect x="430" y="410" width="280" height="150" class="box"/><text x="570" y="470" class="txt">HLS C simulation</text><text x="570" y="510" class="small">synthesizable C/C++</text>
+  <rect x="800" y="280" width="280" height="150" class="box"/><text x="940" y="340" class="txt">HLS synthesis</text><text x="940" y="380" class="small">generated Verilog</text>
+  <rect x="1170" y="280" width="300" height="150" class="box"/><text x="1320" y="340" class="txt">C/RTL co-simulation</text><text x="1320" y="380" class="small">six RTL transactions</text>
+  <rect x="570" y="690" width="460" height="120" class="pass"/><text x="800" y="740" class="txt">Contract observations agree</text><text x="800" y="777" class="small">results, status, attempts, actions and counters</text>
+  <path d="M340 270L428 225" class="arrow"/><path d="M340 340L428 485" class="arrow"/><path d="M710 485L800 390" class="arrow"/><path d="M1080 355H1168" class="arrow"/><path d="M570 300V650H690V688" class="arrow"/><path d="M1320 430V650H910V688" class="arrow"/>
+</svg>

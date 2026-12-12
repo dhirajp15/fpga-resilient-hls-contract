@@ -1,0 +1,22 @@
+# AMD Vitis HLS generated output
+build/
+build-native/
+.Xil/
+*.log
+*.jou
+*.str
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+*~
+.DS_Store
+
+# Local licensing and credentials
+*.lic
+*.pem
+*.key
+
+# Publication conversion intermediates
+docs/submission/
+
